@@ -1,0 +1,103 @@
+/* WhyChooseUs.css */
+.why-choose-us {
+    padding: 100px 0;
+    background: var(--background);
+}
+
+.features-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.feature-list {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.feature-item {
+    display: flex;
+    gap: 1.5rem;
+    align-items: flex-start;
+}
+
+.feature-icon-box {
+    background: var(--surface-alt);
+    padding: 1rem;
+    border-radius: 12px;
+    color: var(--primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.feature-content h3 {
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+}
+
+.feature-content p {
+    color: var(--text-secondary);
+}
+
+.why-visual {
+    height: 500px;
+    background: var(--surface-alt);
+    border-radius: 24px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: var(--shadow-lg);
+}
+
+.why-image-cover {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.visual-badge {
+    position: absolute;
+    bottom: 2rem;
+    left: 2rem;
+    background: white;
+    padding: 1rem;
+    border-radius: 12px;
+    box-shadow: var(--shadow-xl);
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    max-width: 300px;
+}
+
+.badge-icon {
+    background: #dcfce7;
+    color: #16a34a;
+    padding: 0.5rem;
+    border-radius: 50%;
+    display: flex;
+}
+
+.badge-text h4 {
+    font-size: 0.9rem;
+    margin-bottom: 0;
+    color: var(--text-main);
+}
+
+.badge-text p {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+@media (max-width: 968px) {
+    .features-container {
+        grid-template-columns: 1fr;
+    }
+
+    .why-visual {
+        height: 300px;
+        order: -1;
+    }
+}
